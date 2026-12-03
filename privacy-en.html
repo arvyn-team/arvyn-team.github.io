@@ -130,6 +130,14 @@
     border-radius: 4px;
     padding: 0 3px;
   }
+  section ul {
+    margin: 0 0 14px;
+    padding-left: 22px;
+    font-size: 16.5px;
+    color: #24282c;
+  }
+  section li { margin: 0 0 6px; }
+  section ul:last-child { margin-bottom: 0; }
 </style>
 </head>
 <body>
@@ -140,7 +148,7 @@
         <div class="brand-name">ARVYN</div>
       </div>
       <h1>Privacy policy</h1>
-      <p class="subtitle">Last updated: 30/11/2026 — EU Regulation 2016/679 (GDPR)</p>
+      <p class="subtitle">Last updated: 03/12/2026 — EU Regulation 2016/679 (GDPR)</p>
       <p class="subtitle" style="margin-top:4px"><a href="privacy.html">Italiano</a> · <strong>English</strong> · <a href="privacy-de.html">Deutsch</a> · <a href="privacy-es.html">Español</a> · <a href="privacy-fr.html">Français</a></p>
       <p class="intro">This notice explains what data I collect through ARVYN, why I collect it, who I share it with and what you can do to control it, as required by Regulation (EU) 2016/679 (GDPR). This is a translation: in case of discrepancies, the Italian version prevails.</p>
     </header>
@@ -152,18 +160,19 @@
 
     <section>
       <h2>2. What data I collect</h2>
-      <p>Account data: email, name, password (never stored in plain text, only in encrypted form).</p>
+      <p>Account data: email, name and password (if you set one: never stored in plain text, only in encrypted form). If you sign in with Google or Apple, I only receive your name, your email and a code that identifies your account with them; with Apple, if you choose “Hide My Email”, I receive an address created by Apple that forwards messages to your email. I don't receive your password or any other data from your Google or Apple account.</p>
       <p>Onboarding data: sex, age, height, weight, occupational activity level, daily steps, goal (lose weight/maintain/build muscle), target weight, training experience, any notes on injuries or physical limitations that you provide yourself.</p>
       <p>Usage data: logged meals (with photos, text descriptions or chat messages, and the calculated nutritional values), logged workouts (exercises, sets, reps, weights, duration, calories estimated with a standard formula, not by artificial intelligence), conversations with the AI coach, Body roadmap photos and weight, coach memory (the information you choose to have it remember, for example goals, injuries or preferences), multi-week training programs, meal plans and shopping list (with the preferences you choose: style, foods to exclude such as lactose-containing dairy or gluten, time available), recipes saved or created with the coach, logged fasts (start, end and chosen schedule, for example 16:8), daily step goal, cardio activities (type, km, time, incline, perceived exertion, time for each km), weekly cardio goal, shoes and their km, credit balance and usage.</p>
       <p>Data from your phone's health app (only if you connect Apple Health or Health Connect from Settings › Health app): steps, hours of sleep, last recorded weight and cardio workouts (type, duration and distance), read-only. This data is read on the phone when needed to show it to you and is not stored on my servers, with two exceptions. If you tap “Import” on the Cardio page, the workouts you choose become workouts logged in ARVYN (type, date, duration and distance), as if you had entered them yourself. If you turn on “Count steps in calories burned”, ARVYN receives and stores your total steps for each day (the last 8 days each time you open the app) in order to add to your calories burned the steps above your activity level; turning it off, or deleting your account, erases them. ARVYN does not write anything to your health app, does not use this data for advertising and does not pass it on to others. If you turn on “Use in AI coach”, each time you ask the coach a question only your average steps and average hours of sleep over the last 7 days are sent to Anthropic, without being stored. You can disconnect and revoke permissions at any time.</p>
-      <p>Data that stays only on your phone: during live cardio, the steps read from the phone's pedometer and your step length stay on the phone; ARVYN only receives the km, the time and the time for each km of the session you save. Photos of meals you choose to log later stay in the app's storage on your phone: they are not uploaded until you tap “Estimate” and are deleted when you estimate or delete them, and in any case after 3 days. Reminders (end of fast, pending photos) are notifications created by the phone itself, without going through my servers. Widgets and Live Activities show the day's calories, macros and workout from a copy of this data stored on the phone. Images to share (end of workout and Body roadmap) are created on the phone: the photo you take or choose for the image is not uploaded to my servers; for the Body roadmap “Before and after”, the photos from your check-ins are downloaded to the phone only to compose the image. The image leaves your phone only if you tap “Share” and choose where to send it (for example Instagram or WhatsApp): from that moment, the privacy policy of the app you chose applies.</p>
-      <p>Automatic technical data: if the app runs into an error, a technical report (without the content of your meals or messages) is automatically sent to the Sentry monitoring service to help me fix the problem.</p>
+      <p>Data that stays only on your phone: during live cardio, the steps read from the phone's pedometer and your step length stay on the phone; ARVYN only receives the km, the time and the time for each km of the session you save. Photos of meals you choose to log later stay in the app's storage on your phone: they are not uploaded until you tap “Estimate” and are deleted when you estimate or delete them, and in any case after 3 days. Reminders (end of fast, pending photos) are notifications created by the phone itself, without going through my servers. Widgets and Live Activities show the day's calories, macros and workout from a copy of this data stored on the phone. Images to share (end of workout and Body roadmap) are created on the phone: the photo you take or choose for the image is not uploaded to my servers; for the Body roadmap “Before and after”, the photos from your check-ins are downloaded to the phone only to compose the image. The image leaves your phone only if you tap “Share” and choose where to send it (for example Instagram or WhatsApp): from that moment, the privacy policy of the app you chose applies. If you tap “Save to gallery”, the image is saved to your phone's photos: ARVYN only asks for permission to add photos, not to see yours.</p>
+      <p>Automatic technical data: if the app or the server runs into an error, a technical report (error message, the place in the code where it happened, phone model and operating system, app version) is automatically sent to the monitoring service Sentry to help me fix the problem. The report does not contain your name, your email, your IP address or the content of your meals, photos or messages. To download app updates, your phone connects to Expo's servers, which only receive the technical data of the request (IP address, operating system, app version and a random code), without device identifiers or data from your account.</p>
     </section>
 
     <section>
       <h2>3. Why I collect it and on what legal basis</h2>
       <p>Account, onboarding, usage and payment data: I process it to provide you with the service you requested — calculating your goals, estimating calories, giving advice through the AI coach, managing credits (legal basis: performance of the contract with you, Art. 6(1)(b) GDPR). For data concerning health, see also section 4 below.</p>
-      <p>Technical error data (Sentry): I process it on the basis of my legitimate interest in keeping the app working and secure (Art. 6(1)(f) GDPR).</p>
+      <p>Sign-in with Google or Apple: I use the name, email and identifier they send me only to create your account and sign you in (performance of the contract, Art. 6(1)(b) GDPR).</p>
+      <p>Technical error data (Sentry) and technical update data (Expo): I process them on the basis of my legitimate interest in keeping the app working, up to date and secure (Art. 6(1)(f) GDPR).</p>
       <p>I do not use your data for advertising and I do not sell it to third parties.</p>
     </section>
 
@@ -177,28 +186,48 @@
     <section>
       <h2>5. Who I share data with</h2>
       <p>Some data is passed on to technical providers that help me run ARVYN, only to the extent strictly necessary to provide the service:</p>
-      <ul><li>Anthropic (Claude) — receives meal photos, the messages you write in the chat about your meals and your questions to the coach, together with the latest messages of the conversation (at most 6, from the last 7 days), the coach memory and some profile data (weight, goal, experience, workouts of the week), in order to generate nutritional estimates and coach replies. For AI workout plans and multi-week programs it receives your goal, equipment, experience, the injury note and the coach memory. For the custom recipe it receives the ingredients you write, the meal, the time available, the foods to exclude, the calorie and protein target for that meal and the coach memory (without the injury notes). For the coach check-ins (weekly, mid-month workouts and monthly) it receives only a summary of the period (average calories and protein, number and minutes of workouts, training volume, the names of the most-trained exercises and of personal records, days on which the water goal was reached, weight trend) and the goal you chose, plus the coach memory if you have filled it in, without your name, email or photos. It does not receive the complete list of your workouts (calories burned are calculated with a standard formula, without artificial intelligence).</li></ul>
-      <ul><li>RevenueCat — manages the subscriptions and top-ups you buy in the App Store or on Google Play: it receives your ARVYN account's internal ID (not your name or email) and the purchase data sent by the store (product, date, expiry, country). It does not receive your card details: Apple or Google handle the payment.</li></ul>
-      <ul><li>Resend — receives your email address in order to send you service emails (account verification, password reset).</li></ul>
-      <ul><li>Railway — hosts the database where all your data is stored.</li></ul>
-      <ul><li>Sentry — receives automatic technical reports if the app runs into an error, without the content of your meals or messages.</li></ul>
-      <ul><li>Open Food Facts — a free public database of packaged products. When you scan a barcode, our server sends it only the code number (printed on the product), without any data that identifies you; the camera image is neither saved nor sent to anyone. When you search for a packaged product by name, our server sends it only the words you typed, again without any data that identifies you. The search for basic foods takes place on our server, without going through third parties.</li></ul>
-      <p>None of these providers is authorized to use your data for its own purposes.</p>
+      <ul>
+        <li>Anthropic (Claude) — receives meal photos, the messages you write in the chat about your meals and your questions to the coach, together with the latest messages of the conversation (at most 6, from the last 7 days), the coach memory and some profile data (weight, goal, experience, workouts of the week), in order to generate nutritional estimates and coach replies. For AI workout plans and multi-week programs it receives your goal, equipment, experience, the injury note and the coach memory. For the custom recipe it receives the ingredients you write, the meal, the time available, the foods to exclude, the calorie and protein target for that meal and the coach memory (without the injury notes). For the coach check-ins (weekly, mid-month workouts and monthly) it receives only a summary of the period (average calories and protein, number and minutes of workouts, training volume, the names of the most-trained exercises and of personal records, days on which the water goal was reached, weight trend) and the goal you chose, plus the coach memory if you have filled it in, without your name, email or photos. It does not receive the complete list of your workouts (calories burned are calculated with a standard formula, without artificial intelligence).</li>
+      </ul>
+      <ul>
+        <li>RevenueCat — manages the subscriptions and top-ups you buy in the App Store or on Google Play: it receives your ARVYN account's internal ID (not your name or email) and the purchase data sent by the store (product, date, expiry, country). It does not receive your card details: Apple or Google handle the payment.</li>
+      </ul>
+      <ul>
+        <li>Resend — receives your email address in order to send you service emails (account verification, password reset).</li>
+      </ul>
+      <ul>
+        <li>Railway — hosts the server and the database where your data is stored, in a data center in the European Union (Amsterdam, Netherlands).</li>
+      </ul>
+      <ul>
+        <li>Sentry — receives the technical error reports described in section 2, stored in a data center in the European Union (Germany).</li>
+      </ul>
+      <ul>
+        <li>Expo — distributes app updates: it only receives the technical data of the request described in section 2.</li>
+      </ul>
+      <ul>
+        <li>Google and Apple — only if you choose to sign in with their account: they confirm who you are and send me your name, email and identifier. Their own privacy policies apply to your Google or Apple account, because they process that data as independent controllers. If you delete your ARVYN account, I also revoke the link with your Google or Apple account.</li>
+      </ul>
+      <ul>
+        <li>Open Food Facts — a free public database of packaged products. When you scan a barcode, our server sends it only the code number (printed on the product), without any data that identifies you; the camera image is neither saved nor sent to anyone. When you search for a packaged product by name, our server sends it only the words you typed, again without any data that identifies you. The search for basic foods takes place on our server, without going through third parties.</li>
+      </ul>
+      <p>The technical providers listed above process data only on my behalf and may not use it for their own purposes. Google and Apple, when you use them to sign in, act instead as independent controllers.</p>
     </section>
 
     <section>
       <h2>6. Transfer of data outside the European Union</h2>
-      <p>Anthropic, RevenueCat, Resend and Sentry are companies based in the United States: the data they receive may therefore also be processed outside the European Economic Area. These providers adhere to standard contractual clauses approved by the European Commission or to equivalent mechanisms to ensure an adequate level of protection for your data. [To be verified and confirmed with each provider, with legal support if needed, before public release — the hosting region chosen on Railway must also be confirmed.]</p>
+      <p>The server and database (Railway) and the error reports (Sentry) are located in data centers in the European Union. Some providers, however, are companies based in the United States, so data may also be processed outside the European Economic Area: Anthropic, RevenueCat, Resend and Expo and, for technical support on their own systems, Railway and Sentry as well.</p>
+      <p>For Anthropic, RevenueCat, Resend, Railway and Sentry, transfers take place under the Standard Contractual Clauses approved by the European Commission, included in their data processing agreements (DPA). Resend, Sentry and Expo also participate in the EU-U.S. Data Privacy Framework, which the European Commission recognised as adequate in its decision of 10 July 2023.</p>
+      <p>Anthropic does not use the data it receives through ARVYN to train its models.</p>
     </section>
 
     <section>
       <h2>7. How long I keep data</h2>
-      <p>Your data is kept for as long as your account is active. If you delete your account (Settings → Delete account), all your data — profile, workouts and programs, meals, meal plans and recipes, fasts, messages and coach memory — is permanently deleted from the live database. It nevertheless remains, for up to 30 days, in the automatic backup copies of the database (used only in the event of serious failures, never consulted for any other purpose), after which it is deleted as well.</p>
+      <p>Your data is kept as long as your account is active. If you delete your account (Settings → Delete account), all your data — profile, workouts and programs, meals, meal plans and recipes, fasts, messages and coach memory — is permanently deleted from the database. It remains for up to 30 days in the daily backup copies of the database, kept on a password-protected computer of the controller in Italy and used only to restore the service in the event of serious failures; after 30 days it is deleted from there too. Error reports on Sentry are deleted automatically within 90 days.</p>
     </section>
 
     <section>
       <h2>8. Data security</h2>
-      <p>Your password is stored only in encrypted form (never in plain text), connections between the app and the server are encrypted, and access to data is protected by authentication. No system is 100% invulnerable, but I take reasonable technical measures to protect your data from unauthorized access.</p>
+      <p>Your password is stored only in encrypted form (never in plain text), connections between the app and the server are encrypted, and access to data is protected by authentication. No system is 100% invulnerable, but I take reasonable technical measures to protect your data from unauthorized access. If you sign in with Google or Apple, the password of those accounts never reaches ARVYN.</p>
     </section>
 
     <section>
@@ -214,12 +243,20 @@
     <section>
       <h2>11. Your rights</h2>
       <p>At any time you can:</p>
-      <ul><li>Download a complete copy of your data (Settings → Export my data).</li></ul>
-      <ul><li>Correct your data (Settings → edit profile).</li></ul>
-      <ul><li>Permanently delete your account and all associated data (Settings → Delete account).</li></ul>
-      <ul><li>Withdraw the consent given during sign-up (for health data, this has the same effect as deleting your account).</li></ul>
+      <ul>
+        <li>Download a complete copy of your data (Settings → Export my data).</li>
+      </ul>
+      <ul>
+        <li>Correct your data (Settings → edit profile).</li>
+      </ul>
+      <ul>
+        <li>Permanently delete your account and all associated data (Settings → Delete account).</li>
+      </ul>
+      <ul>
+        <li>Withdraw the consent given during sign-up (for health data, this has the same effect as deleting your account).</li>
+      </ul>
       <p>For any other request concerning your data, you can write to <a href="mailto:arvynapp@gmail.com">arvynapp@gmail.com</a>.</p>
-      <p>You also always have the right to lodge a complaint with the Italian Data Protection Authority, the Garante per la protezione dei dati personali (Piazza Venezia 11, 00187 Roma — <a href="mailto:garante@gpdp.it">garante@gpdp.it</a> — www.garanteprivacy.it), if you believe that the processing of your data infringes the law.</p>
+      <p>You also always have the right to lodge a complaint with the Italian Data Protection Authority, the Garante per la protezione dei dati personali (Piazza Venezia 11, 00187 Roma — <a href="mailto:garante@gpdp.it">garante@gpdp.it</a> — <a href="https://www.garanteprivacy.it" target="_blank" rel="noopener">www.garanteprivacy.it</a>), if you believe that the processing of your data infringes the law.</p>
     </section>
 
     <section>
