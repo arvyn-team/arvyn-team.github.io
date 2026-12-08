@@ -136,6 +136,79 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://arvynapp.com/terms-fr.html"/>
   </url>
   <url>
+    <loc>https://arvynapp.com/support/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="it" href="https://arvynapp.com/support/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://arvynapp.com/en/support/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://arvynapp.com/de/support/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://arvynapp.com/es/support/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://arvynapp.com/fr/support/"/>
+  </url>
+  <url>
+    <loc>https://arvynapp.com/en/support/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="it" href="https://arvynapp.com/support/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://arvynapp.com/en/support/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://arvynapp.com/de/support/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://arvynapp.com/es/support/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://arvynapp.com/fr/support/"/>
+  </url>
+  <url>
+    <loc>https://arvynapp.com/de/support/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="it" href="https://arvynapp.com/support/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://arvynapp.com/en/support/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://arvynapp.com/de/support/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://arvynapp.com/es/support/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://arvynapp.com/fr/support/"/>
+  </url>
+  <url>
+    <loc>https://arvynapp.com/es/support/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="it" href="https://arvynapp.com/support/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://arvynapp.com/en/support/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://arvynapp.com/de/support/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://arvynapp.com/es/support/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://arvynapp.com/fr/support/"/>
+  </url>
+  <url>
+    <loc>https://arvynapp.com/fr/support/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="it" href="https://arvynapp.com/support/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://arvynapp.com/en/support/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://arvynapp.com/de/support/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://arvynapp.com/es/support/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://arvynapp.com/fr/support/"/>
+  </url>
+  <url>
     <loc>https://arvynapp.com/delete-account.html</loc>
+  </url>
+  <url>
+    <loc>https://arvynapp.com/guide/</loc>
+    <lastmod>2026-12-07</lastmod>
+  </url>
+  <url>
+    <loc>https://arvynapp.com/guide/calorie-da-foto/</loc>
+    <lastmod>2026-12-07</lastmod>
+  </url>
+  <url>
+    <loc>https://arvynapp.com/guide/progressione-carico/</loc>
+    <lastmod>2026-12-07</lastmod>
+  </url>
+  <url>
+    <loc>https://arvynapp.com/guide/digiuno-intermittente/</loc>
+    <lastmod>2026-12-07</lastmod>
+  </url>
+  <url>
+    <loc>https://arvynapp.com/guide/proteine-allenamento/</loc>
+    <lastmod>2026-12-07</lastmod>
+  </url>
+  <url>
+    <loc>https://arvynapp.com/guide/fabbisogno-calorico/</loc>
+    <lastmod>2026-12-07</lastmod>
+  </url>
+  <url>
+    <loc>https://arvynapp.com/guide/passi-al-giorno/</loc>
+    <lastmod>2026-12-07</lastmod>
   </url>
 </urlset>

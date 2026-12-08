@@ -394,7 +394,7 @@ footer .copy{grid-column:1/-1;display:flex;justify-content:space-between;flex-wr
   .stage{height:560px}
   .chip.c1{left:-4%}.chip.c2{right:-4%}.chip.c3{left:2%}.chip.c4{right:2%}
   .story .wrap{grid-template-columns:1fr;gap:0;align-content:start;height:100%;padding-top:84px}
-  .story .head{display:none}
+  .story .head{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
   .screen-stack{width:min(54vw,250px,calc((100svh - 330px) / 2.118));margin:0 auto}
   .steps{height:200px;text-align:center}
   .step p{margin:0 auto}
@@ -515,6 +515,8 @@ footer .copy{grid-column:1/-1;display:flex;justify-content:space-between;flex-wr
       <a href="#funzioni" data-i="nav.features">Funzioni</a>
       <a href="#coach" data-i="nav.coach">Coach AI</a>
       <a href="#prezzi" data-i="nav.pricing">Prezzi</a>
+      <a href="guide/">Guide</a>
+      <a href="support/" data-i="nav.support">Assistenza</a>
     </nav>
     <div class="lang" id="lang">
       <button class="lang-btn" id="langBtn" aria-haspopup="true" aria-expanded="false" aria-label="Lingua"><span id="langCur">IT</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="m6 9 6 6 6-6"/></svg></button>
@@ -559,7 +561,7 @@ footer .copy{grid-column:1/-1;display:flex;justify-content:space-between;flex-wr
     <div class="stage" id="stage" aria-hidden="true">
       <div class="halo"></div><div class="ring"></div><div class="ring r2"></div>
       <div class="tilt" id="tilt">
-        <div class="phone"><img id="heroShot" src="img/it-live.webp" width="560" height="1186" alt="" fetchpriority="high"><div class="glare"></div></div>
+        <div class="phone"><img id="heroShot" src="img/it-live.webp" srcset="img/it-live-400.webp 400w, img/it-live.webp 560w" sizes="(max-width:560px) 220px, clamp(230px,26vw,320px)" width="560" height="1186" alt="" fetchpriority="high"><div class="glare"></div></div>
         <div class="chip c1"><span class="dot"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="M12 19V5m-6 6 6-6 6 6"/></svg></span><span><small data-i="chip.1">Oggi prova a salire</small><b>12 kg × 10</b></span></div>
         <div class="chip c2"><span class="dot"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M7 3h10v3a5 5 0 0 1-4 4.9V14h3v3H8v-3h3v-3.1A5 5 0 0 1 7 6V3Zm-4 1h3v2a3 3 0 0 1-2 2.8V7H3V4Zm15 0h3v3h-1v1.8A3 3 0 0 1 18 6V4ZM7 19h10v2H7z"/></svg></span><span><small data-i="chip.2">Record personale</small><b>57,5 kg</b></span></div>
         <div class="chip c3"><span class="dot"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><circle cx="12" cy="12" r="8"/><path d="M12 4a8 8 0 0 1 8 8h-8Z" fill="currentColor"/></svg></span><span><small data-i="chip.3">Proteine di oggi</small><b class="tabnum">142 / 160 g</b></span></div>
@@ -587,7 +589,7 @@ footer .copy{grid-column:1/-1;display:flex;justify-content:space-between;flex-wr
         <div class="count tabnum"><span class="cur"><span id="countCur">01</span></span><small>/ 07</small></div>
         <div class="rail" id="rail"></div>
       </div>
-      <div class="screen-stack" id="stack"><img src="img/it-home.webp" width="560" height="1186" alt="Calorie e macro a colpo d&#x27;occhio" loading="eager" decoding="async" class=on><img src="img/it-foto.webp" width="560" height="1186" alt="Fotografa il piatto, l&#x27;AI conta i macro" loading="eager" decoding="async"><img src="img/it-live.webp" width="560" height="1186" alt="Ti dice quando aumentare il carico" loading="lazy" decoding="async"><img src="img/it-coach.webp" width="560" height="1186" alt="Risposte con fonti scientifiche" loading="lazy" decoding="async"><img src="img/it-scheda.webp" width="560" height="1186" alt="Il coach crea la tua scheda settimanale" loading="lazy" decoding="async"><img src="img/it-pasti.webp" width="560" height="1186" alt="Ricette sul tuo obiettivo, gratis" loading="lazy" decoding="async"><img src="img/it-progressi.webp" width="560" height="1186" alt="Guarda crescere la tua forza" loading="lazy" decoding="async"></div>
+      <div class="screen-stack" id="stack"><img src="img/it-home.webp" srcset="img/it-home-400.webp 400w, img/it-home.webp 560w" sizes="(max-width:980px) min(54vw,250px), 360px" width="560" height="1186" alt="Calorie e macro a colpo d&#x27;occhio" loading="eager" decoding="async" class=on><img src="img/it-foto.webp" srcset="img/it-foto-400.webp 400w, img/it-foto.webp 560w" sizes="(max-width:980px) min(54vw,250px), 360px" width="560" height="1186" alt="Fotografa il piatto, l&#x27;AI conta i macro" loading="eager" decoding="async"><img src="img/it-live.webp" srcset="img/it-live-400.webp 400w, img/it-live.webp 560w" sizes="(max-width:980px) min(54vw,250px), 360px" width="560" height="1186" alt="Ti dice quando aumentare il carico" loading="lazy" decoding="async"><img src="img/it-coach.webp" srcset="img/it-coach-400.webp 400w, img/it-coach.webp 560w" sizes="(max-width:980px) min(54vw,250px), 360px" width="560" height="1186" alt="Risposte con fonti scientifiche" loading="lazy" decoding="async"><img src="img/it-scheda.webp" srcset="img/it-scheda-400.webp 400w, img/it-scheda.webp 560w" sizes="(max-width:980px) min(54vw,250px), 360px" width="560" height="1186" alt="Il coach crea la tua scheda settimanale" loading="lazy" decoding="async"><img src="img/it-pasti.webp" srcset="img/it-pasti-400.webp 400w, img/it-pasti.webp 560w" sizes="(max-width:980px) min(54vw,250px), 360px" width="560" height="1186" alt="Ricette sul tuo obiettivo, gratis" loading="lazy" decoding="async"><img src="img/it-progressi.webp" srcset="img/it-progressi-400.webp 400w, img/it-progressi.webp 560w" sizes="(max-width:980px) min(54vw,250px), 360px" width="560" height="1186" alt="Guarda crescere la tua forza" loading="lazy" decoding="async"></div>
       <div>
         <div class="steps" id="steps"><div class="step on"><div class="lbl">La tua giornata</div><h3>Calorie e macro a colpo d'occhio</h3><p>Obiettivo calcolato su corpo, lavoro e allenamento. Pasti, acqua e allenamento di oggi in una sola schermata.</p></div><div class="step"><div class="lbl">Foto pasto</div><h3>Fotografa il piatto, l'AI conta i macro</h3><p>Calorie e macro stimati in pochi secondi. Oppure descrivi il pasto, scansiona il codice a barre o ripeti quello di ieri.</p></div><div class="step"><div class="lbl">Allenamento live</div><h3>Ti dice quando aumentare il carico</h3><p>Serie per serie, con recupero, riscaldamento e superset. Quando sei pronto, ti propone il carico successivo.</p></div><div class="step"><div class="lbl">Coach AI</div><h3>Risposte con fonti scientifiche</h3><p>Chiedi tutto su allenamento e alimentazione: ogni risposta cita OMS, ACSM, EFSA o LARN.</p></div><div class="step"><div class="lbl">Scheda guidata</div><h3>Il coach crea la tua scheda settimanale</h3><p>Singolo allenamento, piano settimanale o programma di 4, 6 o 8 settimane, con l'attrezzatura che hai.</p></div><div class="step"><div class="lbl">Piano pasti</div><h3>Ricette sul tuo obiettivo, gratis</h3><p>Oltre 300 ricette su misura per calorie e proteine, con la lista della spesa automatica.</p></div><div class="step"><div class="lbl">Progressi</div><h3>Guarda crescere la tua forza</h3><p>Grafici per esercizio, serie per muscolo e record personali riconosciuti in tempo reale.</p></div></div>
         <div class="rail mob-rail" id="rail2" style="display:none"></div>
@@ -742,6 +744,8 @@ footer .copy{grid-column:1/-1;display:flex;justify-content:space-between;flex-wr
       <a id="lnkPrivacy" href="privacy.html" data-i="ft.privacy">Informativa privacy</a>
       <a id="lnkTerms" href="terms.html" data-i="ft.terms">Termini d'uso</a>
       <a href="delete-account.html" data-i="ft.delete">Eliminazione account</a>
+      <a href="guide/">Guide</a>
+      <a href="support/" data-i="nav.support">Assistenza</a>
       <a href="mailto:support@arvynapp.com" data-i="ft.contact">Contatti</a>
     </nav>
     <div class="copy"><span>© 2026 ARVYN</span><span><span data-i="ft.upd">Pagina aggiornata il 5 dicembre 2026</span> · <span data-i="ft.made">Fatto in Italia</span></span></div>
@@ -756,7 +760,7 @@ const PAGE_LANG = "it", BASE = "", LANGS = { it:"", en:"en/", de:"de/", es:"es/"
 const T = {
 it:{
  "meta.title":"ARVYN — Allenamenti, pasti e coach AI",
- "nav.how":"Come funziona","nav.features":"Funzioni","nav.coach":"Coach AI","nav.pricing":"Prezzi","nav.cta":"Scarica",
+ "nav.how":"Come funziona","nav.features":"Funzioni","nav.coach":"Coach AI","nav.pricing":"Prezzi","nav.support":"Assistenza","nav.cta":"Scarica",
  "hero.eyebrow":"Fitness · Nutrizione · Coach AI","hero.w1":"Allenamenti.","hero.w2":"Pasti.","hero.w3":"Coach AI.",
  "hero.sub":"Il tuo percorso fitness in un'unica app: schede che si adattano a te, calorie dalla foto del piatto e un coach che risponde citando le linee guida ufficiali.",
  "soon":"Presto su","hero.n1":"Gratis da scaricare","hero.n2":"30 crediti AI di prova","hero.n3":"5 lingue",
@@ -800,7 +804,7 @@ it:{
 },
 en:{
  "meta.title":"ARVYN — Workouts, meals and an AI coach",
- "nav.how":"How it works","nav.features":"Features","nav.coach":"AI coach","nav.pricing":"Pricing","nav.cta":"Download",
+ "nav.how":"How it works","nav.features":"Features","nav.coach":"AI coach","nav.pricing":"Pricing","nav.support":"Support","nav.cta":"Download",
  "hero.eyebrow":"Fitness · Nutrition · AI coach","hero.w1":"Workouts.","hero.w2":"Meals.","hero.w3":"AI coach.",
  "hero.sub":"Your whole fitness journey in one app: plans that adapt to you, calories from a photo of your plate and a coach that answers with sources from official guidelines.",
  "soon":"Coming to","hero.n1":"Free to download","hero.n2":"30 free AI trial credits","hero.n3":"5 languages",
@@ -844,7 +848,7 @@ en:{
 },
 de:{
  "meta.title":"ARVYN — Training, Ernährung und KI-Coach",
- "nav.how":"So funktioniert's","nav.features":"Funktionen","nav.coach":"KI-Coach","nav.pricing":"Preise","nav.cta":"Download",
+ "nav.how":"So funktioniert's","nav.features":"Funktionen","nav.coach":"KI-Coach","nav.pricing":"Preise","nav.support":"Support","nav.cta":"Download",
  "hero.eyebrow":"Fitness · Ernährung · KI-Coach","hero.w1":"Training.","hero.w2":"Essen.","hero.w3":"KI-Coach.",
  "hero.sub":"Dein ganzer Fitnessweg in einer App: Pläne, die sich dir anpassen, Kalorien aus einem Foto deines Tellers und ein Coach, der mit Quellen aus offiziellen Leitlinien antwortet.",
  "soon":"Bald verfügbar","hero.n1":"Kostenlos herunterladen","hero.n2":"30 kostenlose KI-Test-Credits","hero.n3":"5 Sprachen",
@@ -888,7 +892,7 @@ de:{
 },
 es:{
  "meta.title":"ARVYN — Entrenamientos, comidas y coach con IA",
- "nav.how":"Cómo funciona","nav.features":"Funciones","nav.coach":"Coach IA","nav.pricing":"Precios","nav.cta":"Descargar",
+ "nav.how":"Cómo funciona","nav.features":"Funciones","nav.coach":"Coach IA","nav.pricing":"Precios","nav.support":"Ayuda","nav.cta":"Descargar",
  "hero.eyebrow":"Fitness · Nutrición · Coach IA","hero.w1":"Entrenos.","hero.w2":"Comidas.","hero.w3":"Coach IA.",
  "hero.sub":"Tu camino fitness en una sola app: rutinas que se adaptan a ti, calorías a partir de una foto del plato y un coach que responde citando guías oficiales.",
  "soon":"Pronto en","hero.n1":"Descarga gratis","hero.n2":"30 créditos de IA de prueba","hero.n3":"5 idiomas",
@@ -932,7 +936,7 @@ es:{
 },
 fr:{
  "meta.title":"ARVYN — Entraînements, repas et coach IA",
- "nav.how":"Comment ça marche","nav.features":"Fonctions","nav.coach":"Coach IA","nav.pricing":"Tarifs","nav.cta":"Télécharger",
+ "nav.how":"Comment ça marche","nav.features":"Fonctions","nav.coach":"Coach IA","nav.pricing":"Tarifs","nav.support":"Aide","nav.cta":"Télécharger",
  "hero.eyebrow":"Fitness · Nutrition · Coach IA","hero.w1":"Séances.","hero.w2":"Repas.","hero.w3":"Coach IA.",
  "hero.sub":"Tout ton parcours fitness dans une app : des programmes qui s'adaptent à toi, les calories d'après une photo de ton assiette et un coach qui répond en citant des recommandations officielles.",
  "soon":"Bientôt sur","hero.n1":"Gratuite à télécharger","hero.n2":"30 crédits IA d'essai","hero.n3":"5 langues",
@@ -1097,7 +1101,7 @@ const story = $(".story"), stack = $("#stack"), stepsBox = $("#steps"), rail = $
 let cur = -1;
 function buildStory(){
   const s = T[lang].steps;
-  stack.innerHTML = STEP_KEYS.map((k,i) => `<img src="${BASE}img/${lang}-${k}.webp" width="560" height="1186" alt="${s[i][1].replace(/"/g,"&quot;")}" loading="${i < 2 ? "eager" : "lazy"}" decoding="async">`).join("");
+  stack.innerHTML = STEP_KEYS.map((k,i) => `<img src="${BASE}img/${lang}-${k}.webp" srcset="${BASE}img/${lang}-${k}-400.webp 400w, ${BASE}img/${lang}-${k}.webp 560w" sizes="(max-width:980px) min(54vw,250px), 360px" width="560" height="1186" alt="${s[i][1].replace(/"/g,"&quot;")}" loading="${i < 2 ? "eager" : "lazy"}" decoding="async">`).join("");
   stepsBox.innerHTML = s.map(([l,h,p]) => `<div class="step"><div class="lbl">${l}</div><h3>${h}</h3><p>${p}</p></div>`).join("");
   rail.innerHTML = rail2.innerHTML = s.map(() => `<i><b></b></i>`).join("");
   big.innerHTML = s.map(x => `<div>${x[3]}</div>`).join("");
